@@ -4,15 +4,16 @@ Cambridge Airbnb Finder
 Leyna Nguyen | CS230-5
 Dataset: airbnb_camb_listings.csv
 AI coding partner: ChatGPT
-App URL: ADD YOUR STREAMLIT LINK AFTER PUBLISHING
+App URL: https://cambridge-airbnb-finder-7fwybprirqs5yimzdzvm68.streamlit.app/
 """
 
-# Run with: streamlit run app.py
-# #[DEPLOY] NOT COMPLETE UNTIL PUBLISHED
-# Link: ADD YOUR REAL STREAMLIT LINK
-# The CSV stays in the same folder as app.py.
-# requirements.txt contains streamlit and pandas.
-# After deployment, explain the files or issue you checked.
+# #[DEPLOY]
+# Link: https://cambridge-airbnb-finder-7fwybprirqs5yimzdzvm68.streamlit.app
+# I uploaded app.py, airbnb_camb_listings.csv, and
+# requirements.txt to GitHub.
+# I used a relative file path so the CSV could load
+# when Streamlit published my website.
+# I checked that the app loaded with the map and listings.
 
 from pathlib import Path
 import pandas as pd
